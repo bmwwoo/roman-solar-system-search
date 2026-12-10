@@ -8,20 +8,20 @@ repository owner. It has not been independently verified or peer reviewed; treat
 
 ## Bottom line
 
-- **452 uncatalogued candidate objects in total**: 223 trans-Neptunian, 10 at roughly Jupiter's distance,
-  67 main-belt-type, and 152 fast movers seen for only 6 minutes each. About 249 are strong detections; the rest include
+- **461 uncatalogued candidate objects in total**: 231 trans-Neptunian, 10 at roughly Jupiter's distance,
+  68 main-belt-type, and 152 fast movers seen for only 6 minutes each. About 258 are strong detections; the rest include
   an estimated 20-25 false alarms. The breakdown follows.
-- **No candidate dwarf planet with H_V < 4.5 was found.** The brightest new distant object has H_V ~ 7.9
+- **No candidate dwarf planet with H_V < 4.5 was found.** The brightest new distant object has H_V ~ 7.6
   (roughly 100-200 km across). Nothing here can be entered in the "brightest unmeasured candidates" table. The section
   *Dwarf-planet coverage* below says exactly how much sky and distance was ruled out; the area Roman has observed so far
   is small enough that finding one was always a long shot (expected number well under 0.1).
-- **New (uncatalogued) trans-Neptunian candidates: 223**
+- **New (uncatalogued) trans-Neptunian candidates: 231**
   - 34 from single-frame detections in the ecliptic deep field ("field K"), each followed for up to 13.8 h;
   - 166 fainter ones from shift-and-stack of the same field's 120 exposures (S/N >= 7; 125 of them at S/N >= 8), down to m_AB ~ 28.4;
-  - 23 in other pointings (Backgrounds program and one Orion tile), each seen in 5-7 filters over 2.5-9 h.
-- **Other new candidates:** 10 slow objects at ~4-6 AU and 37 main-belt objects in field K; 30 main-belt-type
+  - 31 in other pointings (Backgrounds program and one Orion tile), each seen in 5-7 filters over 2.5-9 h; one of them on two nights 7.8 days apart, at a parallax-measured 76.6 AU.
+- **Other new candidates:** 10 slow objects at ~4-6 AU and 37 main-belt objects in field K; 31 main-belt-type
   objects in other pointings; 152 faint fast movers in the wide-area tiling (3 detections over 6 minutes each, ~87% expected to be real).
-- **Known objects recovered** (pipeline validation): 31 in field K and 17 elsewhere, including the TNOs
+- **Known objects recovered** (pipeline validation): 31 in field K and 18 elsewhere, including the TNOs
   (2001 ON108), (2025 NP548), 131696 (2001 XT254), 523730 (2014 OH394).
 - All candidates are **short arcs (hours)**. Distances, inclinations and H values assume circular orbits and are indicative only.
   Nothing has been submitted to the Minor Planet Center.
@@ -100,11 +100,13 @@ so this is a pointer for follow-up, not a classification.
 Positions are for MJD 61313.9694. Full list: `results/K_stack_candidates.csv`; stamp montages: `figs/stack_stamps_*.png`.
 Stack magnitudes are calibrated against the bright objects that also have catalogue photometry (scatter ~0.2-0.3 mag).
 
-### 3. Other pointings (23 new distant candidates, 30 new inner-system candidates)
+### 3. Other pointings (31 new distant candidates, 31 new inner-system candidates)
 
 | ID | RA (deg) | Dec (deg) | MJD | rate ("/hr) | PA | N det | filters | AB mag | r (AU) | i (deg) | H_V |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 337.0-8.5-d19 | 336.60978 | -8.45257 | 61338.207 | 0.82 | 243.1 | 9 | 5 | 25.82 | 82 | 11 | 7.6 |
 | 322.3-25.1-149 | 322.66831 | -25.20229 | 61373.752 | 1.73 | 52.5 | 7 | 7 | 23.75 | 46 | 11 | 7.9 |
+| 140.826.9-d66 | 140.92954 | 26.48327 | 61337.782 | 0.76 | 74.7 | 20 | 5 | 25.87 | 77 | 21 | 8.0 |
 | 327.5-43.4-27 | 327.04704 | -43.16951 | 61373.758 | 2.22 | 25.7 | 6 | 6 | 24.20 | 49 | 34 | 8.1 |
 | 156.510.0-0 | 156.24052 | 10.03791 | 61337.540 | 2.42 | 110.9 | 28 | 7 | 24.07 | 42 | 3 | 8.5 |
 | 319.5-16.1-3 | 319.69661 | -16.06222 | 61373.747 | 1.81 | 71.6 | 6 | 6 | 24.13 | 42 | 1 | 8.7 |
@@ -118,15 +120,28 @@ Stack magnitudes are calibrated against the bright objects that also have catalo
 | 323.6-29.7-64 | 323.91734 | -29.72447 | 61373.755 | 2.20 | 41.5 | 6 | 6 | 24.25 | 40 | 24 | 9.0 |
 | 84.5-5.1-14 | 84.85773 | -5.16020 | 61321.558 | 1.73 | 203.7 | 13 | 5 | 24.52 | 42 | 28 | 9.1 |
 | 304.6-29.9-2 | 304.35239 | -29.89923 | 61338.078 | 1.01 | 29.6 | 25 | 7 | 24.49 | 41 | 16 | 9.1 |
+| 337.0-8.5-d3 | 337.28830 | -8.48929 | 61338.208 | 1.42 | 245.5 | 24 | 6 | 24.86 | 44 | 2 | 9.3 |
 | 326.2-38.8-17 | 326.14414 | -38.61657 | 61373.758 | 2.27 | 38.3 | 6 | 6 | 24.61 | 41 | 32 | 9.3 |
 | 319.5-16.1-1 | 319.73538 | -16.19477 | 61373.766 | 1.82 | 71.2 | 10 | 5 | 24.77 | 42 | 1 | 9.3 |
+| 304.6-29.9-d7 | 304.91769 | -29.94288 | 61338.070 | 0.72 | 29.6 | 18 | 5 | 25.82 | 52 | 11 | 9.5 |
+| 140.826.9-d1 | 140.70521 | 26.96975 | 61337.788 | 0.99 | 94.0 | 21 | 6 | 25.83 | 50 | 48 | 9.7 |
 | 318.0-11.6-6 | 317.89142 | -11.70073 | 61373.747 | 2.19 | 75.8 | 12 | 6 | 24.46 | 35 | 16 | 9.7 |
 | 304.6-29.9-9 | 304.52152 | -29.75567 | 61338.072 | 1.31 | 27.2 | 13 | 7 | 24.37 | 34 | 23 | 9.8 |
 | 337.0-8.5-39 | 337.43048 | -8.52472 | 61338.203 | 1.67 | 243.2 | 13 | 7 | 24.67 | 36 | 7 | 9.9 |
 | 324.9-34.2-20 | 325.21787 | -34.29619 | 61373.757 | 2.88 | 38.1 | 6 | 6 | 24.47 | 33 | 22 | 10.0 |
+| 140.826.9-d0 | 140.89795 | 26.73409 | 61345.492 | 1.27 | 74.9 | 25 | 7 | 25.03 | 37 | 12 | 10.1 |
 | 319.5-16.1-2 | 319.53327 | -16.18732 | 61373.747 | 2.60 | 76.3 | 6 | 6 | 24.46 | 30 | 14 | 10.3 |
 | 304.6-29.9-3 | 304.45041 | -29.79675 | 61338.074 | 1.17 | 42.5 | 27 | 7 | 24.80 | 32 | 13 | 10.4 |
+| 304.6-29.9-d4 | 304.49796 | -29.73099 | 61338.079 | 1.05 | 31.8 | 22 | 6 | 25.74 | 39 | 13 | 10.6 |
 | 337.0-8.5-43 | 336.67697 | -8.28650 | 61338.204 | 2.45 | 237.6 | 12 | 6 | 23.42 | 22 | 12 | 10.7 |
+| 140.826.9-d144 | 140.95007 | 26.93715 | 61345.507 | 0.85 | 85.6 | 7 | 4 | 26.02 | 41 | 41 | 10.7 |
+
+8 of these (IDs with `-d`) come from a deeper pass restricted to slow motion (m < 26.3, rate < 1.1"/hr); cutouts in `figs/verify_cutouts_deep.png`.
+
+**One object has a multi-night arc.** `140.826.9-d66` was picked up independently on two nights 7.8 days apart (10 detections each). A single Keplerian
+orbit fits all 20 positions with 0.024" rms (chi2 27 for 34 degrees of freedom; unrelated track pairs give chi2 > 10^5), which fixes its distance by
+parallax: **76.6 +- 0.4 AU**, inclination ~21 deg. The line-of-sight velocity is not constrained, so the orbit itself is open (a >= 60 AU, perihelion
+29-47 AU): a scattered-disc or detached object near H_V ~ 8. It is the only object here whose distance does not rest on a circular-orbit assumption.
 
 A distant (>= 20 AU) circular orbit fits each of these much better than, or as well as, a main-belt one. Image cutouts at every epoch:
 `figs/verify_cutouts_otherfields.png`, `figs/verify_cutouts_otherfields_2.png`. Tables: `results/otherfields_candidates.csv`, `results/otherfields_astrometry.csv`.
@@ -150,7 +165,7 @@ search would have seen it:
 | Other multi-epoch pointings | 8.7 deg2 (15 pointings within 15 deg of the ecliptic) | 24.8 / 26.3 | ~134 AU / ~189 AU |
 | Wide-area tiling | ~9 deg2 | 22.6 | ~81 AU |
 
-No object brighter than H_V ~ 7.9 turned up in any of them. Three things were chased and rejected on the way: a stack peak at
+No object brighter than H_V ~ 7.6 turned up in any of them. Three things were chased and rejected on the way: a stack peak at
 0.085"/hr (formally ~600 AU and H ~ 1.5) whose track lies on faint static sources in the un-differenced images; a triplet of single-epoch sources
 in the deep co-add catalogues (0.2"/hr, ~285 AU) that a targeted stack shows to be a chance alignment; and two bright "fast movers"
 in the tiling that are saturated stars.

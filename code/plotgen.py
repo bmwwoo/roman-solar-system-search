@@ -1,7 +1,7 @@
 """Montage of image cutouts for vetted candidates in other fields. usage: plotgen.py out.png"""
 import glob, sys, os, numpy as np, pandas as pd
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-fs = sorted(glob.glob('data/cut/*.npz')); V = pd.read_csv('data/trawl/all_vet.csv')
+fs = sorted(glob.glob(os.environ.get('CUTDIR', 'data/cut') + '/*.npz')); V = pd.read_csv(os.environ.get('VETCSV', 'data/trawl/all_vet.csv'))
 n = len(fs); fig, ax = plt.subplots(n, 6, figsize=(10.5, 1.8 * n), squeeze=False)
 for i, f in enumerate(fs):
     z = np.load(f, allow_pickle=True); name = os.path.basename(f)[:-4]; g, cid = name.rsplit('_', 1)

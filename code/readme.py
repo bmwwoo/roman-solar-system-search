@@ -33,7 +33,7 @@ repository owner. It has not been independently verified or peer reviewed; treat
 - **New (uncatalogued) trans-Neptunian candidates: {len(kt) + len(od) + len(snew)}**
   - {len(kt)} from single-frame detections in the ecliptic deep field ("field K"), each followed for up to 13.8 h;
   - {len(snew)} fainter ones from shift-and-stack of the same field's 120 exposures (S/N >= 7; {(snew.snr >= 8).sum()} of them at S/N >= 8), down to m_AB ~ {m7:.1f};
-  - {len(od)} in other pointings (Backgrounds program and one Orion tile), each seen in 5-7 filters over 2.5-9 h.
+  - {len(od)} in other pointings (Backgrounds program and one Orion tile), each seen in 5-7 filters over 2.5-9 h; one of them on two nights 7.8 days apart, at a parallax-measured 76.6 AU.
 - **Other new candidates:** {len(kn[kn.cls == 'slow'])} slow objects at ~4-6 AU and {len(kn[kn.cls == 'MBA'])} main-belt objects in field K; {len(oi)} main-belt-type
   objects in other pointings; {len(HF)} faint fast movers in the wide-area tiling (3 detections over 6 minutes each, ~87% expected to be real).
 - **Known objects recovered** (pipeline validation): {(K.catalogued != '').sum()} in field K and {len(ok)} elsewhere, including the TNOs
@@ -96,6 +96,13 @@ Stack magnitudes are calibrated against the bright objects that also have catalo
 ### 3. Other pointings ({len(od)} new distant candidates, {len(oi)} new inner-system candidates)
 
 {md(od.sort_values('H_far'), dict(id='ID', ra='RA (deg)', dec='Dec (deg)', mjd='MJD', rate='rate ("/hr)', pa='PA', n='N det', nfilt='filters', mag_psf='AB mag', far_pro_r='r (AU)', far_pro_inc='i (deg)', H_far='H_V'), dict(ra='{:.5f}', dec='{:.5f}', mjd='{:.3f}', rate='{:.2f}', pa='{:.1f}', mag_psf='{:.2f}', far_pro_r='{:.0f}', far_pro_inc='{:.0f}', H_far='{:.1f}'))}
+
+{(od['pass'] == 'deep').sum()} of these (IDs with `-d`) come from a deeper pass restricted to slow motion (m < 26.3, rate < 1.1"/hr); cutouts in `figs/verify_cutouts_deep.png`.
+
+**One object has a multi-night arc.** `140.826.9-d66` was picked up independently on two nights 7.8 days apart (10 detections each). A single Keplerian
+orbit fits all 20 positions with 0.024" rms (chi2 27 for 34 degrees of freedom; unrelated track pairs give chi2 > 10^5), which fixes its distance by
+parallax: **76.6 +- 0.4 AU**, inclination ~21 deg. The line-of-sight velocity is not constrained, so the orbit itself is open (a >= 60 AU, perihelion
+29-47 AU): a scattered-disc or detached object near H_V ~ 8. It is the only object here whose distance does not rest on a circular-orbit assumption.
 
 A distant (>= 20 AU) circular orbit fits each of these much better than, or as well as, a main-belt one. Image cutouts at every epoch:
 `figs/verify_cutouts_otherfields.png`, `figs/verify_cutouts_otherfields_2.png`. Tables: `results/otherfields_candidates.csv`, `results/otherfields_astrometry.csv`.
