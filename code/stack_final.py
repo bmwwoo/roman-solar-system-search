@@ -78,6 +78,12 @@ SLOW_OK = [(302.68383, -20.04381)]     # slow tracks reproduced by the independe
 okslow = np.array([any(abs(r - a) < 2e-4 and abs(d - b) < 2e-4 for a, b in SLOW_OK) for r, d in zip(T.ra, T.dec)])
 T['grade'] = np.where((T.rate < 0.35) & ~okslow, 'X', np.where((T.nfilt3 < 2) & (T.snr < 12), 'C', np.where(T.snr >= 8, 'A', 'B')))     # C: signal in one filter block only -> doubtful     # X: slow track (>~200 AU); template self-subtraction and static-source residuals make these unverified
 T = T.sort_values(['snr'], ascending=False).reset_index(drop=True); T.insert(0, 'id', [f'KS{i + 1:03d}' for i in range(len(T))])
+def pubid(c):     # internal 'TNO91' -> public id 'KT091' used in results/K_catalog_candidates.csv
+    c = '' if not isinstance(c, str) else c
+    for k, p in (('TNO', 'KT'), ('slow', 'KJ'), ('MBA', 'KM')):
+        if c.startswith(k): return '%s%03d' % (p, int(c[len(k):]))
+    return c
+T['cat'] = [pubid(c) for c in T.cat]
 os.makedirs('results', exist_ok=True); T.to_csv('results/K_stack_candidates.csv', index=False)
 pd.set_option('display.width', 250); pd.set_option('display.max_rows', 500)
 print(T[['id', 'det', 'ra', 'dec', 'rate', 'pa', 'snr', 'sn_f146', 'sn_f106', 'sn_f158', 'm146', 'r_au', 'inc', 'H_est', 'cat', 'wcs_rms']].round(3).to_string())

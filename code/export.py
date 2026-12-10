@@ -3,7 +3,7 @@ import os, glob, numpy as np, pandas as pd
 os.makedirs('results', exist_ok=True)
 # ---------- field K (program 1083, 120 undithered exposures over 13.8 h)
 C = pd.read_csv('data/K/cands1.csv'); D = pd.read_parquet('data/K/link1_trackdets.parquet'); E = pd.read_csv('data/K/exptable.csv')
-C['catalogued'] = C.known.fillna('').astype(str); C['id'] = ['K%s%03d' % ({'TNO': 'T', 'slow': 'S', 'MBA': 'M'}[c], t) for c, t in zip(C.cls, C.tid)]
+C['catalogued'] = C.known.fillna('').astype(str); C['id'] = ['K%s%03d' % ({'TNO': 'T', 'slow': 'J', 'MBA': 'M'}[c], t) for c, t in zip(C.cls, C.tid)]
 keep = ['id', 'cls', 'catalogued', 'n', 'span_h', 'mjd_ref', 'ra', 'dec', 'mura', 'mudec', 'rate', 'pa', 'rms_mas', 'det', 'm_f146', 'm_f106', 'm_f158', 'r_circ', 'delta', 'inc_circ', 'allsol', 'V_est', 'H_est']
 C[keep].sort_values(['cls', 'H_est']).to_csv('results/K_catalog_candidates.csv', index=False, float_format='%.6f')
 E['iexp'] = E.groupby('det').cumcount() if 'iexp' not in E else E.iexp

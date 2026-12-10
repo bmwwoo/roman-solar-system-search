@@ -163,6 +163,13 @@ in the tiling that are saturated stars.
 - Stack detections with 7 <= S/N < 8 (grade B) include an estimated 4-5 false ones over the full field.
 - Roman positions are from the catalogue centroids re-registered on field stars (10-30 mas scatter); no absolute tie beyond the pipeline WCS.
 
+## Object names
+
+The IDs are working labels made up for this search, not official designations (those are assigned only by the Minor Planet Center).
+`K` = the deep ecliptic field ("field K"). `KT###` = distant (trans-Neptunian-like), `KJ###` = slow objects at roughly Jupiter's distance,
+`KM###` = main-belt objects, all followed in single exposures; `KS###` = found by the image stack, numbered from the most to the least significant.
+Objects in other pointings are named `<RA><Dec>-<n>` after their field, and the tiling fast movers are `HF###`.
+
 ## Files
 
 - `results/` - candidate tables and per-detection astrometry (CSV). `ades_draft_*.psv` are the same detections of the single-frame distant candidates
