@@ -139,6 +139,11 @@ The IDs are working labels made up for this search, not official designations (t
 `KM###` = main-belt objects, all followed in single exposures; `KS###` = found by the image stack, numbered from the most to the least significant.
 Objects in other pointings are named `<RA><Dec>-<n>` after their field, and the tiling fast movers are `HF###`.
 
+## Licence
+
+Code (`code/`, `py`) is under the MIT licence (`LICENSE`). The candidate tables, figures and this README are under CC BY 4.0 (`LICENSE-DATA`):
+use them for anything, with credit. The underlying Roman images and catalogues are public NASA data under NASA's own terms.
+
 ## Files
 
 - `results/` - candidate tables and per-detection astrometry (CSV). `ades_draft_*.psv` are the same detections of the single-frame distant candidates
