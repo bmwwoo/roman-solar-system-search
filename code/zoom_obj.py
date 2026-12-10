@@ -92,9 +92,11 @@ for n, (filt, exp) in enumerate(PICK):
         ax2.plot([TIGHT / 2 - 0.3, TIGHT / 2 - 1.3], [-TIGHT / 2 + 0.3, -TIGHT / 2 + 0.3], color=INK, lw=2, solid_capstyle='butt')
         ax2.text(TIGHT / 2 - 0.8, -TIGHT / 2 + 0.42, '1 arcsec', ha='center', va='bottom', color=INK, fontsize=9.5)
 rate = np.hypot(px[0], py[0]) * 3600
-fig.text(0.035, 0.95, f'{OID}: the brightest new Kuiper belt candidate, crossing the star field in one night', fontsize=18, color=INK, weight='bold')
+SHARE = len(sys.argv) > 2 and sys.argv[2] == 'share'     # version for posting: no internal label in the headline, data credit added
+fig.text(0.035, 0.95, ('A possible new Kuiper belt object, crossing the star field in one night' if SHARE else f'{OID}: the brightest new Kuiper belt candidate, crossing the star field in one night'), fontsize=18, color=INK, weight='bold')
+if SHARE: fig.text(0.985, 0.317, f'Public Roman Space Telescope data (program 1083), 30 Sep - 1 Oct 2026. Working label {OID}; candidate, not independently verified.', fontsize=9.5, color=MUTED, ha='right')
 fig.text(0.035, 0.908, f'Same {WIDE:.0f}-arcsecond patch of sky at four times. The circled dot moves {rate * (th.max() - th.min()):.0f} arcseconds in {th.max() - th.min():.1f} hours '
          f'along the dashed line (drawn just below the path); everything else stays put.', fontsize=11.5, color=MUTED)
 fig.text(0.035, 0.315, f'Close-up of the object itself in each frame ({TIGHT:.0f} arcseconds across)', fontsize=12.5, color=INK)
-fig.savefig(f'figs/zoom_{OID}.png', dpi=170, facecolor='white')
+fig.savefig(f'figs/zoom_{OID}_share.png' if SHARE else f'figs/zoom_{OID}.png', dpi=170, facecolor='white')
 print('wrote', f'figs/zoom_{OID}.png')
