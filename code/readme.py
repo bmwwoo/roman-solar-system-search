@@ -126,6 +126,9 @@ in the tiling that are saturated stars.
 
 ## Caveats
 
+- Not everything in the archive was searched. The largest gap is the Galactic-bulge mosaic (program 1054, about 8 deg2 only 4-7 deg from the ecliptic):
+  its pipeline catalogues stop near magnitude 19.5 because of crowding, and a deeper search of the raw images was started but not finished.
+  Crowded fields in the Magellanic Cloud and Carina, spectroscopic programs, and several fields more than 50 deg from the ecliptic were also not searched.
 - Arcs are 2.5-14 h (6 min for the tiling). None of these objects could be recovered later without follow-up; orbits are not determined.
 - Distances come from the parallax-dominated motion under a circular-orbit assumption; a few objects also admit an inner-system
   solution (columns `near_r`, `allsol`). H_V uses a single assumed colour and no phase/light-curve correction: +-0.5 mag at best.
