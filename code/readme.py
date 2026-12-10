@@ -23,6 +23,9 @@ repository owner. It has not been independently verified or peer reviewed; treat
 
 ## Bottom line
 
+- **{len(kt) + len(od) + len(snew) + len(kn[kn.cls != 'TNO']) + len(oi) + len(HF)} uncatalogued candidate objects in total**: {len(kt) + len(od) + len(snew)} trans-Neptunian, {len(kn[kn.cls == 'slow'])} at roughly Jupiter's distance,
+  {len(kn[kn.cls == 'MBA']) + len(oi)} main-belt-type, and {len(HF)} fast movers seen for only 6 minutes each. About {len(kn) + len(od) + len(oi) + (snew.snr >= 8).sum() - 10} are strong detections; the rest include
+  an estimated 20-25 false alarms. The breakdown follows.
 - **No candidate dwarf planet with H_V < 4.5 was found.** The brightest new distant object has H_V ~ {min(kt.H_est.min(), od.H_far.min()):.1f}
   (roughly 100-200 km across). Nothing here can be entered in the "brightest unmeasured candidates" table. The section
   *Dwarf-planet coverage* below says exactly how much sky and distance was ruled out; the area Roman has observed so far

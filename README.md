@@ -8,6 +8,9 @@ repository owner. It has not been independently verified or peer reviewed; treat
 
 ## Bottom line
 
+- **452 uncatalogued candidate objects in total**: 223 trans-Neptunian, 10 at roughly Jupiter's distance,
+  67 main-belt-type, and 152 fast movers seen for only 6 minutes each. About 249 are strong detections; the rest include
+  an estimated 20-25 false alarms. The breakdown follows.
 - **No candidate dwarf planet with H_V < 4.5 was found.** The brightest new distant object has H_V ~ 7.9
   (roughly 100-200 km across). Nothing here can be entered in the "brightest unmeasured candidates" table. The section
   *Dwarf-planet coverage* below says exactly how much sky and distance was ruled out; the area Roman has observed so far
