@@ -1,0 +1,6 @@
+#!/bin/sh
+# list every program under roman/public (skips ones already listed)
+for p in 1006 1008 1009 1012 1013 1014 1015 1016 1017 1018 1019 1020 1023 1024 1025 1026 1029 1031 1032 1033 1034 1035 1036 1039 1040 1041 1042 1043 1047 1048 1049 1051 1052 1053 1054 1055 1059 1060 1061 1062 1084 1086 1087 1088 1089 1092 1093 1096; do
+  [ -s lists/$p.tsv ] || python3 code/s3list.py roman/public/$p/ lists/$p.tsv
+done
+echo ALLDONE

@@ -1,0 +1,9 @@
+data/
+logs/
+venv/
+.cache/
+.config/
+.mpl/
+__pycache__/
+*.pyc
+.DS_Store
